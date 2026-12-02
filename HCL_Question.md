@@ -1,5 +1,4 @@
 # HCL DevOps Interview Questions (Final Master List)
-https://github.com/sibaram-srs/azure-devops-interview-guide/blob/main/O_Interview-15.md
 ---
 
 # 1. Introduction & Project Experience
